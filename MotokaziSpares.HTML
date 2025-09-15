@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motokazi Spares - Premium Motorcycle Parts Kenya</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+          
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }  
+        
+        /* Header Styles */
+        header {
+            background-color: #e8491d;
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        } 
+          
+        .logo {
+            <img src="a-logo-with-the-text-motokazi-motorcycle_r8DEYFqUTv-4HSJL790RTQ_qZCDLpUIQmq3HTfVjg-vRA>"width="330"height="150"
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+        
+        nav ul {
+            display: flex;  
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('motorcycle-hero.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 5rem 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #e8491d;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        .btn:hover {
+            background: #333;
+        }
+        
+        .btn-secondary {
+            background: #333;
+        }
+        
+        .btn-secondary:hover {
+            background: #e8491d;
+        }
+        
+        /* Features Section */
+        .features {
+            padding: 3rem 0;
+            background: white;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .feature-item {
+            text-align: center;
+            padding: 1.5rem;
+            border-radius: 5px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }   
+        
+        .feature-item i {
+            font-size: 2.5rem;
+            color: #e8491d;
+            margin-bottom: 1rem;
+        }
+        
+        /* About Section */
+        .about {
+            padding: 3rem 0;
+            background: #f4f4f4;
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+        
+        .about-image img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        
+        /* Products Section */
+        .products {
+            padding: 3rem 0;
+            background: white;
+        }
+        
+        .product-categories {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .category-btn {
+            padding: 0.5rem 1rem;
+            background: #f4f4f4;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+        .category-btn.active {
+            background: #e8491d;
+            color: white;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .product-card {
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .product-card:hover {
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transform: translateY(-5px);
+        }
+        
+        .product-image {
+            height: 200px;
+            background: #f4f4f4;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .product-info {
+            padding: 1rem;
+        }
+        
+        .product-info h3 {
+            margin-bottom: 0.5rem;
+        }
+        
+        .product-price {
+            font-weight: bold;
+            color: #e8491d;
+            margin: 0.5rem 0;
+        }
+        
+        .add-to-cart {
+            width: 100%;
+            padding: 0.5rem;
+            background: #333;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+        /* Brands Section */
+        .brands {
+            padding: 3rem 0;
+            background: #f4f4f4;
+        }
+        
+        .brands-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 2rem;
+            align-items: center;
+        }
+        
+        .brand-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .brand-item img {
+            max-width: 100%;
+            height: auto;
+            filter: grayscale(100%);
+            transition: all 0.3s ease;
+        }
+        
+        .brand-item:hover img {
+            filter: grayscale(0);
+        }
+        
+        /* Contact Section */
+        .contact {
+            padding: 3rem 0;
+            background: white;
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .contact-info-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 0.8rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        
+        .contact-form button {
+            background: #e8491d;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            padding: 2rem 0;
+        }
+        
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+        
+        .footer-logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-links h3 {
+            margin-bottom: 1rem;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links ul li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .footer-links ul li a {
+            color: #ddd;
+            text-decoration: none;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .social-links a {
+            color: white;
+            font-size: 1.2rem;
+        }
+        
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid #555;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 1rem;
+                justify-content: center;
+            }
+            
+            .about-content,
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">Motokazi Spares</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#brands">Brands</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Motokazi Spares Shop for High-Quality Motorcycle Spare Parts, Kisumu-Kenya</h1>
+            <p>Premium Motorcycle Parts & Accessories – Wholesale & Retail – Fast Delivery Across Kenya</p>
+            <div class="cta-buttons">
+                <a href="#products" class="btn">Shop Now</a>
+                <a href="#contact" class="btn btn-secondary">Bulk Orders? Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Motokazi Spares?</h2>
+                <p>Established in 2018 in Kisumu, Opposite Kibuye market along Kisumu-Kakamage road. Motokazi Motorcycle Spares has grown from a small retail shop to the region's trusted supplier of quality spare parts. For six years, we've served boda boda operators, mechanics, and retailers across Kisumu, Siaya, and Homa Bay with genuine parts for Bajaj, TVS, and Chinese-brand motorcycles. Our commitment to affordable pricing (with 15% wholesale discounts) and same-day delivery within 50km radius has earned us 2,500+ loyal customers. By maintaining 95% part availability and introducing mobile workshops in 2021, we've helped reduce motorcycle downtime by 40% for our clients. Today, our 3-branch network continues to fuel East Africa's motorcycle revolution with reliability at its core.</p>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Wide Range of Parts</h3>
+                    <p>Genuine & aftermarket parts for all major motorcycle brands</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-tags"></i>
+                    <h3>Affordable Prices</h3>
+                    <p>Competitive pricing with bulk discounts available</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-truck"></i>
+                    <h3>Fast Delivery</h3>
+                    <p>Nationwide shipping with same-day options in Nairobi</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-headset"></i>
+                    <h3>Expert Support</h3>
+                    <p>Knowledgeable staff to help you find the right parts</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Motokazi Spares</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Leading Motorcycle Spare Parts Supplier in Kenya</h3>
+                    <p>We are a trusted supplier of high-quality motorcycle spare parts, serving riders, mechanics, and retailers across Kenya. Our mission is to provide durable, affordable, and genuine motorcycle parts with excellent customer service.</p>
+                    <p>With years of experience in the industry, we understand the needs of motorcycle owners and mechanics. We stock an extensive inventory of parts for popular brands like TVS, Bajaj, Hero, and many more.</p>
+                </div>
+                <div class="about-image">
+                    <img src="motorcycle-parts-shop.jpg" alt="Our motorcycle parts shop">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <div class="product-categories">
+                <button class="category-btn active">All Products</button>
+                <button class="category-btn">Engine Parts</button>
+                <button class="category-btn">Electrical Parts</button>
+                <button class="category-btn">Body Parts</button>
+                <button class="category-btn">Tires & Wheels</button>
+                <button class="category-btn">Braking System</button>
+                <button class="category-btn">Accessories</button>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-cog" style="font-size: 3rem; color: #ccc;"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bajaj Boxer Clutch Cable</h3>
+                        <p class="product-compatibility">Fits Bajaj Boxer 150cc</p>
+                        <p class="product-price">KSh 850</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-lightbulb" style="font-size: 3rem; color: #ccc;"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>TVS HL Headlight Assembly</h3>
+                        <p class="product-compatibility">Fits TVS HL 100/125</p>
+                        <p class="product-price">KSh 1,200</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-tire" style="font-size: 3rem; color: #ccc;"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Motorcycle Tire 3.00-18</h3>
+                        <p class="product-compatibility">Universal Fit</p>
+                        <p class="product-price">KSh 3,500</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-bolt" style="font-size: 3rem; color: #ccc;"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Motorcycle Battery 12V 5Ah</h3>
+                        <p class="product-compatibility">For most 100-150cc bikes</p>
+                        <p class="product-price">KSh 4,800</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="#products" class="btn">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="brands" id="brands">
+        <div class="container">
+            <h2 class="section-title">Brands We Stock</h2>     
+                    <!-- NEW CONTENT STARTS HERE -->
+                    <div class="brands-intro" style="max-width: 800px; margin: 0 auto 2rem; text-align: center;">
+                        <p>We stock genuine and high-quality aftermarket parts for all major motorcycle brands in Kenya. Our inventory includes engine components, electrical parts, tires, brakes, and accessories specifically designed for these brands. With direct partnerships with manufacturers and trusted suppliers, we ensure compatibility and durability for all parts.</p>
+                        <a href="#inventory-details" class="btn" style="margin-top: 1rem; display: inline-block;">
+                            Learn More About Our Inventory
+                        </a>
+                    </div>
+                    <!-- NEW CONTENT ENDS HERE -->
+                    
+                    <div class="brands-grid">
+                        <!-- Existing brand logos grid -->
+                        <div class="brand-item">
+                            <img src="https://via.placeholder.com/150x80?text=TVS" alt="TVS">
+                        </div>
+                        <!-- ... other brand items ... -->
+                    </div>
+                </div>
+            </section>
+            <script>
+                document.querySelector('.btn[href="#inventory-details"]').addEventListener('click', function(e) {
+                    e.preventDefault();
+                    alert("Detailed inventory popup would open here!\n(Replace this with a modal showing brand-specific parts lists.)");
+                });
+            </script>
+            <div class="brands-grid">
+                <div class="brand-item">
+                    <img src="https://via.placeholder.com/150x80?text=TVS" alt="TVS">
+                </div>
+                <div class="brand-item">
+                    <img src="https://via.placeholder.com/150x80?text=Bajaj" alt="Bajaj">
+                </div>
+                <div class="brand-item">
+                    <img src="https://via.placeholder.com/150x80?text=Hero" alt="Hero">
+                </div>
+                <div class="brand-item">
+                    <img src="https://via.placeholder.com/150x80?text=Honda" alt="Honda">
+                </div>
+                <div class="brand-item">
+                    <img src="https://via.placeholder.com/150x80?text=Yamaha" alt="Yamaha">
+                </div>
+                <div class="brand-item">
+                    <img src="https://via.placeholder.com/150x80?text=JinCheng" alt="JinCheng">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <div class="contact-info-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+254 700 123 456</span>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>+254 700 123 456</span>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@motokazi.co.ke</span>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Moto Lane, Nairobi CBD, Kenya</span>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <p><strong>Business Working Hours:</strong></p>
+                            <p>Mon-Fri: 8:00 AM - 6:00 PM</p>
+                            <p>Sat: 9:00 AM - 4:00 PM</p>
+                            <p>Sun: Closed</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="tel" placeholder="Your Phone Number">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo">Motokazi Spares</div>
+                    <p>Your trusted source for quality motorcycle spare parts in Kenya. Wholesale and retail with nationwide delivery.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#brands">Brands</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Warranty</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Motokazi Spares. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for category filtering
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryBtns = document.querySelectorAll('.category-btn');
+            
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    categoryBtns.forEach(b => b.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    // Here you would typically filter products
+                    // For now we'll just log the category
+                    console.log('Filtering by:', this.textContent);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
